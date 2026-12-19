@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.mahamy.tasks2",
+        "sha256_cert_fingerprints": ["13:3F:7F:7B:65:BD:5A:83:20:93:3A:5F:91:4A:82:6B:B7:49:D0:3C:F6:7E:5D:8E:FD:D7:3C:76:A4:9C:15:21"]
+      }
+    }]
