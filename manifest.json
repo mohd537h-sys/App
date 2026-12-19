@@ -1,0 +1,16 @@
+{
+  "name": "مهامي",
+  "short_name": "مهامي",
+  "description": "تطبيق مهام يومية بنقاط خبرة واستريك",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f4fa",
+  "theme_color": "#6366f1",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
